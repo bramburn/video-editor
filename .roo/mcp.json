@@ -1,1 +1,20 @@
-{"mcpServers":{"github":{"command":"/Users/bramburn/dev/github-mcp-server/github-mcp-server","args":["stdio"],"env":{"GITHUB_PERSONAL_ACCESS_TOKEN":"YOUR_GITHUB_TOKEN_HERE","GITHUB_TOOLSETS":"repos,stargazers","GITHUB_READ_ONLY":"1"},"alwaysAllow":["get_file_contents","search_repositories","search_code"]}}}
+{
+    "mcpServers": {
+        "github": {
+            "command": "C:\\dev\\github-mcp-server\\github-mcp-server.exe",
+            "args": [
+                "stdio"
+            ],
+            "env": {
+                
+                "GITHUB_TOOLSETS": "repos,stargazers",
+                "GITHUB_READ_ONLY": "1"
+            },
+            "alwaysAllow": [
+                "get_file_contents",
+                "search_code",
+                "search_repositories"
+            ]
+        }
+    }
+}

@@ -410,3 +410,4 @@ Before calling attempt_completion, verify:
 - Workflow Guide: `.roo/guides/CONTEXT_WORKFLOW_GUIDE.md`
 - Directory Structure: `.roo/guides/CONTEXT_DIRECTORY_STRUCTURE.md`
 
+MAKE SURE YOU WRITE THE CONTEXT FILE TO THE FILESYSTEM. DO NOT RETURN IT TO THE ORCHESTRATOR.

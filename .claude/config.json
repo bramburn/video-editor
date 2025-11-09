@@ -1,0 +1,65 @@
+{
+  "mcpServers": {
+    "github": {
+      "command": "C:\\dev\\github-mcp-server\\github-mcp-server.exe",
+      "args": ["stdio"],
+      "env": {
+        
+        "GITHUB_TOOLSETS": "repos,stargazers",
+        "GITHUB_READ_ONLY": "1"
+      },
+      "alwaysAllow": ["get_file_contents", "search_repositories", "search_code"]
+    }
+  },
+  "project": {
+    "name": "AI Video Repurposing Platform",
+    "type": "video-processing",
+    "tech_stack": {
+      "backend": "Python",
+      "video_processing": ["MoviePy", "FFmpeg-Python"],
+      "transcription": "Assembly.ai API",
+      "audio_analysis": "librosa",
+      "nlp": ["spaCy", "OpenAI GPT-4o-mini"],
+      "orchestration": "LangChain",
+      "api_framework": "FastAPI",
+      "stock_footage": ["Pexels", "Unsplash APIs"]
+    },
+    "cost_model": "$39 per 100 videos",
+    "development_phases": 18,
+    "key_differentiators": [
+      "API-First Design",
+      "Minimal Local ML (CPU-only)",
+      "Free B-Roll Sources",
+      "Cost Efficiency"
+    ]
+  },
+  "agents": {
+    "prd_agents": [
+      "prd-feature-intake",
+      "prd-dependency-manager",
+      "prd-code-context-integrator",
+      "prd-system-requirements-manager",
+      "prd-validator",
+      "prd-merger",
+      "prd-logical-sorter",
+      "prd-resequencer",
+      "prd-folder-resequencer"
+    ],
+    "context_agents": [
+      "context-engineer",
+      "context-orchestrator"
+    ]
+  },
+  "workflow": {
+    "sequential_thinking": true,
+    "memory_graph_operations": true,
+    "structured_output": true,
+    "cost_optimization": true
+  },
+  "file_structure": {
+    "prds_directory": "PRDs/",
+    "context_directory": "PRDs/[PRD-Name]/context/",
+    "agents_directory": ".claude/agents/",
+    "configuration_directory": ".claude/"
+  }
+}

@@ -375,3 +375,4 @@ Before calling attempt_completion, verify:
 - Context Template: `.roo/templates/context_template.md`
 - Research Protocol: `.roo/guides/RESEARCH_ORCHESTRATION_PROTOCOL.md`
 
+if you get the content of the context file, you must write it to the filesystem using CODE agent if you get some content from the CONTEXT ENGINEER agent, you must write it to the filesystem using CODE agent
